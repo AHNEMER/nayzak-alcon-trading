@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
             </ul>
           </div>
           
-          {/* Column 3: Contact */}
+          {/* Column 3: Contact ss*/}
           <div>
              <h3 className="text-xl font-bold mb-4">{t.footerContactTitle}</h3>
             <ul className="space-y-3 text-gray-400">

@@ -40,7 +40,7 @@ export const translations = {
     footerDescription: 'We provide integrated solutions for commercial and industrial labels, RFID, and barcode systems to enhance your business\'s efficiency and accuracy.',
     footerLinksTitle: 'Quick Links',
     footerContactTitle: 'Contact Us',
-    footerContactLocation: 'Riyadh, Saudi Arabia',
+    footerContactLocation: 'Dammam, Saudi Arabia',
     footerRights: 'Nayzak Alcon Trading. All rights reserved.',
   },
   ar: {
@@ -84,7 +84,7 @@ export const translations = {
     footerDescription: 'نوفر حلولاً متكاملة من الملصقات التجارية والصناعية، وأنظمة RFID والباركود لتعزيز كفاءة أعمالك ودقتها.',
     footerLinksTitle: 'روابط سريعة',
     footerContactTitle: 'تواصل معنا',
-    footerContactLocation: 'الرياض، المملكة العربية السعودية',
+    footerContactLocation: 'الدمام المملكة العربية السعودية',
     footerRights: 'نيزك الكون التجارية. جميع الحقوق محفوظة.',
   },
 };
